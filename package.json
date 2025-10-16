@@ -1,0 +1,25 @@
+{
+  "name": "react-basic2",
+  "version": "1.0.0",
+  "description": "This is second part of namaste react.",
+  "scripts": {
+    "test": "jest"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Atulsaini2806/React-Basic2.git"
+  },
+  "author": "\"Akshay Saini\"",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/Atulsaini2806/React-Basic2/issues"
+  },
+  "homepage": "https://github.com/Atulsaini2806/React-Basic2#readme",
+  "devDependencies": {
+    "parcel": "^2.16.0"
+  },
+  "dependencies": {
+    "react": "^19.2.0",
+    "react-dom": "^19.2.0"
+  }
+}
